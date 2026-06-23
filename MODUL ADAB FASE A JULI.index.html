@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Modul Adab Al-Yaumiyah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Smooth transitions for accordions */
+        .accordion-content {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .accordion-content.open {
+            max-height: 1000px;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-800 pb-20">
+
+    <!-- Header -->
+    <header class="bg-green-600 text-white p-4 shadow-md sticky top-0 z-50">
+        <h1 class="text-xl font-bold"><i class="fas fa-book-open mr-2"></i> Adab Al-Yaumiyah</h1>
+        <p class="text-sm opacity-90">Fase 1 (Kelas 1-2) - Edisi Bulan Juli</p>
+        <p class="text-xs mt-1 bg-green-700 inline-block px-2 py-1 rounded">Tema: Aku Cinta Allah & Mengucap Yang Baik (Keterlibatan Sosial dan Berbagi)</p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <div class="flex border-b border-gray-300 bg-white sticky top-[88px] z-40">
+        <button onclick="switchTab('unit1')" id="tab-unit1" class="flex-1 py-3 text-center text-green-600 border-b-2 border-green-600 font-semibold transition-colors duration-200">
+            <i class="fas fa-star mr-1"></i> Unit 1: Basmalah & Hamdalah
+        </button>
+        <button onclick="switchTab('unit2')" id="tab-unit2" class="flex-1 py-3 text-center text-gray-500 border-b-2 border-transparent hover:text-green-600 transition-colors duration-200">
+            <i class="fas fa-handshake mr-1"></i> Unit 2: Salam Kedamaian
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="p-4 max-w-2xl mx-auto">
+
+        <!-- UNIT 1 -->
+        <div id="unit1" class="tab-content block">
+            <div class="bg-white p-4 rounded-lg shadow-sm mb-6 border border-gray-100">
+                <h2 class="font-bold text-lg text-green-700 mb-2">Filosofi & Wawasan Guru</h2>
+                <p class="text-sm text-gray-600 mb-3">Menanamkan kesadaran kehadiran Allah melalui Basmalah (sumber kekuatan, perlindungan) dan Hamdalah (rasa syukur, menghargai proses).</p>
+                <div class="bg-blue-50 p-3 rounded text-sm border-l-4 border-blue-400">
+                    <strong>Ide Kegiatan:</strong> Kotak Basmalah & Pohon Hamdalah.
+                </div>
+            </div>
+
+            <h3 class="font-bold text-gray-700 mb-3 mt-4"><i class="fas fa-calendar-week text-green-500"></i> Pekan 1: Keajaiban "Bismillah"</h3>
+            
+            <!-- Hari 1 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h1')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 1: Mengenal Kata Ajaib "Bismillah"</span>
+                    <i id="icon-h1" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h1" class="accordion-content p-4 border-t border-gray-100">
+                    <p class="text-sm text-gray-500 italic mb-3">Tujuan: Siswa mendengar dan mencoba melafalkan "Bismillahirrahmanirrahim" dan mengetahui artinya.</p>
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Gunakan pertanyaan pemantik tentang "kata super" yang membuat kegiatan dilindungi Allah.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Tulis & lafalkan "Bismillah" di papan tulis. Ceritakan kisah super singkat Nabi Sulaiman.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Ucapkan Basmalah bersama sebelum doa pulang.</li>
+                    </ul>
+                    <div class="mt-4 pt-3 border-t border-gray-100">
+                        <label class="flex items-center space-x-2 text-sm text-green-600 font-semibold cursor-pointer">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-green-600 rounded">
+                            <span>Tandai Selesai</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hari 2 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h2')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 2: Kapan Aku Ucapkan Bismillah?</span>
+                    <i id="icon-h2" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h2" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Ulangi lafadz Basmalah bersama.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Gunakan poster gambar anak belajar/makan. Praktik menyebutkan "BISMILLAH!" sebelum aktivitas.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Pesan untuk praktik saat istirahat/makan bekal.</li>
+                    </ul>
+                    <div class="mt-4 pt-3 border-t border-gray-100">
+                        <label class="flex items-center space-x-2 text-sm text-green-600 font-semibold cursor-pointer">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-green-600 rounded">
+                            <span>Tandai Selesai</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hari 3 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h3')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 3: Praktik Mewarnai</span>
+                    <i id="icon-h3" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h3" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Menyanyikan lagu Basmalah (Nada: Topi Saya Bundar).</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Mewarnai kaligrafi "Bismillah". Diiringi nasyid anak.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Pajang hasil karya di dinding kelas.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hari 4 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h4')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 4: Bermain Peran di Stasiun Adab</span>
+                    <i id="icon-h4" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h4" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Mengulang hafalan lafadz Basmalah individu.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Buat 3 stasiun (Makan, Belajar, Minum). Siswa berbaris seperti kereta, berhenti di stasiun dan mengucap Basmalah.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Refleksi kegiatan stasiun.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hari 5 -->
+            <div class="mb-6 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h5')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 5: Mendengar Cerita & Penguatan</span>
+                    <i id="icon-h5" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h5" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Mengulang lagu Basmalah.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Cerita "Kisah Semut Cerdik" dengan boneka tangan.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Simpulkan pentingnya Basmalah pekan ini.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="font-bold text-gray-700 mb-3 mt-4"><i class="fas fa-calendar-week text-green-500"></i> Pekan 2: Syukur "Alhamdulillah" & Review</h3>
+            
+            <!-- Hari 6-10 (Simplified for UI display, structured similarly) -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h6')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 6-10: Rangkuman Pekan 2</span>
+                    <i id="icon-h6" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h6" class="accordion-content p-4 border-t border-gray-100">
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 6:</strong> Mengenal lafadz "Alhamdulillahirabbil'alamin".</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 7:</strong> Praktik dengan media gambar aktivitas penutup (selesai makan/belajar).</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 8:</strong> Minum air putih bersama (Awal Bismillah, Akhir Alhamdulillah).</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 9:</strong> Game cepat tangkas "Bismillah atau Alhamdulillah?".</p>
+                    <p class="text-sm text-gray-600"><strong>Hari 10:</strong> Asesmen observasi praktik simulasi makan & studi kasus lisan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- UNIT 2 -->
+        <div id="unit2" class="tab-content hidden">
+            <div class="bg-white p-4 rounded-lg shadow-sm mb-6 border border-gray-100">
+                <h2 class="font-bold text-lg text-green-700 mb-2">Filosofi & Wawasan Guru</h2>
+                <p class="text-sm text-gray-600 mb-3">Mengajarkan salam sebagai doa untuk sesama, menebar rasa aman, dan melatih anak bertanggung jawab sosial melalui kewajiban menjawab salam.</p>
+                <div class="bg-blue-50 p-3 rounded text-sm border-l-4 border-blue-400">
+                    <strong>Ide Kegiatan:</strong> Duta Salam & Rantai Salam.
+                </div>
+            </div>
+
+            <h3 class="font-bold text-gray-700 mb-3 mt-4"><i class="fas fa-calendar-week text-green-500"></i> Pekan 3: Mengenal & Mengucapkan Salam</h3>
+
+            <!-- Hari 11 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h11')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 11: Mengenal "Salam", Doa Terindah</span>
+                    <i id="icon-h11" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h11" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Pertanyaan pemantik tentang sapaan terbaik.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Ucapkan salam, jelaskan artinya sebagai doa keselamatan bagi orang lain.</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Akhiri kelas dengan mengucap salam sebagai contoh.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Hari 12 -->
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h12')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 12: Wajibnya Menjawab Salam</span>
+                    <i id="icon-h12" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h12" class="accordion-content p-4 border-t border-gray-100">
+                    <ul class="text-sm space-y-3">
+                        <li><span class="font-bold text-blue-600 block">Memahami (5 mnt)</span> Guru masuk kelas, beri salam, amati reaksi.</li>
+                        <li><span class="font-bold text-green-600 block">Mengaplikasi (20-30 mnt)</span> Latih serempak lafadz "Wa'alaikumussalam".</li>
+                        <li><span class="font-bold text-orange-500 block">Merefleksi (5 mnt)</span> Tutup dengan skenario guru salam, siswa menjawab.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hari 16-20 -->
+            <h3 class="font-bold text-gray-700 mb-3 mt-6"><i class="fas fa-calendar-week text-green-500"></i> Pekan 4: Praktik Intensif & Pembiasaan</h3>
+            
+            <div class="mb-3 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion('h16')" class="w-full text-left p-4 bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold text-gray-800">Hari 16-20: Bermain Peran (Role Playing)</span>
+                    <i id="icon-h16" class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                </button>
+                <div id="h16" class="accordion-content p-4 border-t border-gray-100">
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 16:</strong> Adab Bertemu Guru (Siswa masuk kelas satu per satu).</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 17:</strong> Adab dengan Teman (Berpasangan saling berpapasan).</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 18:</strong> Adab Masuk Ruangan (Praktik ketuk pintu).</p>
+                    <p class="text-sm text-gray-600 mb-2"><strong>Hari 19:</strong> Permainan Tamu dan Tuan Rumah.</p>
+                    <p class="text-sm text-gray-600"><strong>Hari 20:</strong> Observasi jurnal anekdot untuk asesmen pembiasaan salam sebulan penuh.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer Profile -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-8">
+        <p class="text-sm mb-1">Pendidikan Akhlak (Adab Al-Yaumiyah) Kelas 1-2</p>
+        <div class="w-16 h-1 bg-green-500 mx-auto my-3 rounded-full"></div>
+        <p class="text-xs font-semibold">Disusun Oleh: Thouan Mubarok</p>
+        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-envelope mr-1"></i> thouanm@gmail.com</p>
+    </footer>
+
+    <!-- Script for Interactivity -->
+    <script>
+        // Tab Switcher
+        function switchTab(tabId) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('block'));
+            
+            // Reset tab styles
+            document.getElementById('tab-unit1').className = "flex-1 py-3 text-center text-gray-500 border-b-2 border-transparent hover:text-green-600 transition-colors duration-200";
+            document.getElementById('tab-unit2').className = "flex-1 py-3 text-center text-gray-500 border-b-2 border-transparent hover:text-green-600 transition-colors duration-200";
+            
+            // Show active tab and style it
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById(tabId).classList.add('block');
+            document.getElementById('tab-' + tabId).className = "flex-1 py-3 text-center text-green-600 border-b-2 border-green-600 font-semibold transition-colors duration-200";
+        }
+
+        // Accordion Toggle
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (content.classList.contains('open')) {
+                content.classList.remove('open');
+                icon.classList.remove('rotate-180');
+            } else {
+                // Optional: Close others
+                // document.querySelectorAll('.accordion-content').forEach(el => el.classList.remove('open'));
+                // document.querySelectorAll('.fa-chevron-down').forEach(el => el.classList.remove('rotate-180'));
+                
+                content.classList.add('open');
+                icon.classList.add('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
